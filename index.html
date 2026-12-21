@@ -7,6 +7,9 @@
   <meta name="description" content="Darwin River makes free, open-source games you can play in a browser.">
   <meta property="og:title" content="Darwin River">
   <meta property="og:description" content="Free, open-source games you play in your browser.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <style>
     :root {
       --bg: #f7f5f0; --surface: #ffffff; --text: #1d1f24; --muted: #5b606b;
@@ -20,7 +23,8 @@
     body { margin: 0; background: var(--bg); color: var(--text);
            font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
     main { max-width: 1040px; margin: 0 auto; padding: 56px 16px 40px; }
-    header h1 { font-size: 2.6rem; letter-spacing: -0.02em; margin: 0 0 8px; }
+    header h1 { font-size: 2.6rem; letter-spacing: -0.02em; margin: 0 0 8px; display: flex; align-items: center; gap: 14px; }
+    header h1 .logo { width: 56px; height: 56px; flex: none; }
     header p { color: var(--muted); font-size: 1.15rem; margin: 0; max-width: 40em; }
     header p.tagline { color: var(--accent); font-size: 1.35rem; font-weight: 600; margin: 0 0 12px; }
     .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -45,7 +49,7 @@
 <body>
 <main>
   <header>
-    <h1>Darwin River</h1>
+    <h1><img class="logo" src="favicon.svg" alt="" width="56" height="56">Darwin River</h1>
     <p class="tagline">Evolve through play</p>
     <p>Free, open-source games you play in your browser. No downloads, no accounts, no cost.</p>
   </header>
