@@ -27,7 +27,7 @@
     header h1 .logo { width: 56px; height: 56px; flex: none; }
     header p { color: var(--muted); font-size: 1.15rem; margin: 0; max-width: 40em; }
     header p.tagline { color: var(--accent); font-size: 1.35rem; font-weight: 600; margin: 0 0 12px; }
-    .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
              gap: 20px; margin-top: 40px; }
     article { background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
               padding: 24px; display: flex; flex-direction: column; overflow: hidden; }
@@ -86,6 +86,17 @@
       <div class="links">
         <a class="play" href="/Descent/">Play</a>
         <a class="src" href="https://github.com/DarwinRiver/Descent">Source</a>
+      </div>
+    </article>
+
+    <article>
+      <a class="shot" href="/Advolition/" tabindex="-1" aria-hidden="true"><img src="images/advolition.jpg" width="1200" height="750" alt="Three Advolition robot trading cards: Sentinel, Gatherer and Pirate." loading="lazy"></a>
+      <h2>Advolition</h2>
+      <p class="tag">Robot roguelike · program in Python or JavaScript</p>
+      <p class="desc">Write a robot's brain in Python or JavaScript, share it as a trading card, and send up to four robots into a random dungeon to scan, collect loot, fight and race their wealth home. Tutorial lessons start from scratch, and no coding is needed to watch a battle.</p>
+      <div class="links">
+        <a class="play" href="/Advolition/">Play</a>
+        <a class="src" href="https://github.com/DarwinRiver/Advolition">Source</a>
       </div>
     </article>
   </section>
