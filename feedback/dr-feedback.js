@@ -17,8 +17,8 @@
 
   // The public (anon) key is meant to be in web pages: the database only lets
   // it add rows, never read them.
-  var SUPABASE_URL = '';   // e.g. https://abcdefghijkl.supabase.co
-  var SUPABASE_KEY = '';   // the project's public (anon / publishable) key
+  var SUPABASE_URL = 'https://mozcjrbgqhlotiejnmoi.supabase.co';
+  var SUPABASE_KEY = 'sb_publishable_RFykj8V8cIquUUKWslmNTQ_jZB6xXxO';   // public key: insert-only
 
   var script = document.currentScript;
   var GAME = (script && script.dataset.game) || 'site';
