@@ -100,13 +100,14 @@ create table if not exists public.events_daily (
 alter table public.events_daily enable row level security;
 revoke all on public.events_daily from anon, authenticated;
 
--- Roll finished days into events_daily, then drop raw events older than 90 days.
+-- Roll the last 7 finished days into events_daily (so a missed night catches up),
+-- then drop raw events older than 90 days.
 create or replace function public.dr_roll_up() returns void
 language sql security definer set search_path = public as $$
   insert into public.events_daily (day, game, event, events, browsers)
     select created_at::date, game, event, count(*), count(distinct session_id)
     from public.events
-    where created_at < current_date
+    where created_at >= current_date - 7 and created_at < current_date
     group by 1, 2, 3
   on conflict (day, game, event) do update
     set events = excluded.events, browsers = excluded.browsers;
