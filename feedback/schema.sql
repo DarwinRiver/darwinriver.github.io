@@ -88,6 +88,11 @@ grant insert (game, reaction, comment, email, context, game_version, session_id,
 grant insert (game, event, props, game_version, session_id, visit_id)
   on public.events to anon;
 
+-- The project owner's secret (service_role) key reads the tables for the weekly
+-- summary, and may delete test or unwanted rows. Newer projects don't grant this
+-- to tables made in SQL.
+grant select, delete on public.feedback, public.events to service_role;
+
 -- Daily totals, kept after raw events are deleted.
 create table if not exists public.events_daily (
   day    date not null,
@@ -99,6 +104,7 @@ create table if not exists public.events_daily (
 );
 alter table public.events_daily enable row level security;
 revoke all on public.events_daily from anon, authenticated;
+grant select on public.events_daily to service_role;
 
 -- Roll the last 7 finished days into events_daily (so a missed night catches up),
 -- then drop raw events older than 90 days.
