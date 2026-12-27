@@ -21,3 +21,5 @@ Darwin River games send two kinds of data to a Supabase database:
 3. Call `window.DR?.track('event_name', { ... })` at moments worth counting, and `window.DR?.askFeedback({ context, question })` at a natural pause (the script decides whether to actually ask: from the second pause in a visit, at most once a week).
 
 `data-tab="false"` hides the always-visible Feedback tab.
+
+Copies of a game on `localhost`, `127.0.0.1` or a `file:` address send nothing, so local runs and automated tests never reach the real database. To test sending locally, set `localStorage["dr-allow-local"] = "1"`.

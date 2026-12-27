@@ -40,6 +40,11 @@
     });
   }
 
+  // A copy of a game running on a developer's own computer (a local server, a file, or an automated test) sends
+  // nothing, so tests never put data in the real database. Set localStorage 'dr-allow-local' to '1' to test sending.
+  var devHost = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])$/.test(location.hostname);
+  if (devHost && get(local, 'dr-allow-local') !== '1') configured = false;
+
   var sessionId = get(local, 'dr-sid') || uuid(); set(local, 'dr-sid', sessionId);   // this browser
   var visitId = get(session, 'dr-vid') || uuid(); set(session, 'dr-vid', visitId);   // this tab's visit
 
