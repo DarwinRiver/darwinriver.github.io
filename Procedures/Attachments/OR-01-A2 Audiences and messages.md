@@ -36,4 +36,4 @@
 
    7. <a id="3.7"></a>**Strategy and board game players**, and friends and families who live apart. Need: a game that fits around their day. Message: "A wargame you play by sending a link, one turn at a time."
 
-4. <a id="4"></a>Keep this list current, per [OR-01](../SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) §5.9. Change a message when a teacher, a playtest, the weekly reports or a batch's results show it is not landing, and when a game gains or changes a feature named here.
+4. <a id="4"></a>Keep this list current, per [OR-01](../SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) §5.10. Change a message when a teacher, a playtest, the weekly reports or a batch's results show it is not landing, and when a game gains or changes a feature named here.

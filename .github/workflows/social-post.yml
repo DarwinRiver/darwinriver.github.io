@@ -1,0 +1,50 @@
+# Publish one post that the project lead approved, per Procedures OR-01 §5.4.
+# Started by hand from the Actions tab, or by Claude for an approved post.
+# Dry run is on unless switched off, so a stray run posts nothing.
+name: Publish an approved social post
+
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: The approved text, exactly as approved
+        required: true
+      network:
+        description: Where to post
+        type: choice
+        options: [both, bluesky, mastodon]
+        default: both
+      source:
+        description: "The approval: the batch issue and post number, or the link to the approving comment"
+        required: true
+      dry_run:
+        description: Dry run (print, post nothing)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: social-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post
+        env:
+          POST_TEXT: ${{ inputs.text }}
+          POST_NETWORK: ${{ inputs.network }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          POST_SOURCE: ${{ inputs.source }}
+          BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
+          BLUESKY_PDS: ${{ vars.BLUESKY_PDS }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_INSTANCE: ${{ vars.MASTODON_INSTANCE }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+        run: |
+          echo "Approval: $POST_SOURCE"
+          python3 social/post.py

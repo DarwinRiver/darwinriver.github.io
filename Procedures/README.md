@@ -6,13 +6,13 @@ These standard operating procedures (SOPs) cover work that spans all of Darwin R
 - **Attachments** are in [Attachments/](Attachments/): machine instructions (M) that Claude follows, templates (T), and appendices (A).
 - **Anchors**: every numbered item has a link anchor, so `…/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md#5.6` opens OR-01 at §5.6. Run `python3 Procedures/Tools/update_anchors.py` after renumbering; `--check` only reports.
 
-To have Claude do a task, name the machine instructions, for example: "Apply OR-01-M1 for March" (a batch of social posts), or "Apply OR-01-M1 to draft a reply to this message."
+To have Claude do a task, name the machine instructions, for example: "Apply OR-01-M1 for March" (a batch of social posts), "Approve posts 1 and 3" (on a batch issue, for Claude to publish), or "Apply OR-01-M1 to read the January posts."
 
 ## Index
 
 | ID | Title | Machine instructions and other attachments |
 |---|---|---|
-| [OR-01](SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) | Reaching learners and teachers on social media | A1 accounts and conduct, A2 audiences and messages, M1 drafting posts, T1 social post |
+| [OR-01](SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) | Reaching learners and teachers on social media | A1 accounts and conduct, A2 audiences and messages, M1 drafting, publishing and reading posts, T1 social post |
 
 ## Categories
 
@@ -20,6 +20,6 @@ To have Claude do a task, name the machine instructions, for example: "Apply OR-
 
 ## Who does what
 
-- **The project lead** sets direction, owns Darwin River's accounts, approves and publishes every post and message, and says when changes to these SOPs are merged.
+- **The project lead** sets direction, owns Darwin River's accounts and their keys, approves every post by its exact text, answers the public, and says when changes to these SOPs are merged.
 - **Contributors** suggest things worth posting in issues labeled `outreach`.
-- **Claude** drafts posts, replies and messages to teachers in issues for the project lead to publish. Claude never posts outside GitHub.
+- **Claude** drafts posts, replies and messages to teachers in issues, reads the accounts' public posts and replies, and publishes on Bluesky and Mastodon only the posts the project lead approved, through the Publish an approved social post Action. Claude never replies, follows, likes, reposts or sends direct messages, and never sees the accounts' keys.

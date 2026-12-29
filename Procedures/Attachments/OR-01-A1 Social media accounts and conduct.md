@@ -2,12 +2,12 @@
 
 1. <a id="1"></a>Accounts
 
-   1. <a id="1.1"></a>These are Darwin River's public channels. Only the project lead, or someone the project lead names here, posts to them, by hand, per [OR-01](../SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) §2.1. An address not yet recorded is filled in here, on a branch merged when the project lead says so, when the account is set up.
+   1. <a id="1.1"></a>These are Darwin River's public channels. Only the project lead, or someone the project lead names here, posts to them, except that Claude publishes posts the project lead has approved on Bluesky and Mastodon, through the Publish an approved social post Action, per [OR-01](../SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) §5.4. An address not yet recorded is filled in here, on a branch merged when the project lead says so, when the account is set up.
 
       | Channel | Address | Posted by | Used for |
       |---|---|---|---|
-      | Bluesky | Not yet set up | The project lead | About one post a week, rotating through the games: code that does something, cards, dungeons, charts, new lessons |
-      | Mastodon | Not yet set up: one account, on an instance whose members include teachers or open-source developers | The project lead | The same as Bluesky |
+      | Bluesky | Not yet set up | The project lead, or Claude for approved posts | About one post a week, rotating through the games: code that does something, cards, dungeons, charts, new lessons |
+      | Mastodon | Not yet set up: one account, on an instance whose members include teachers or open-source developers | The project lead, or Claude for approved posts | The same as Bluesky |
       | Reddit | r/learnprogramming and r/learnpython (Advolition and Descent, when a post teaches something), r/learnjavascript (Frontiers), r/CSEducation (teachers), r/ProgrammingGames (the programming games), r/roguelikes (Advolition and Descent), r/wargame (Battle Lines) | The project lead, by hand | Big moments only, within each community's rules and self-promotion limits |
       | Teacher communities | Not yet chosen: communities of computer science teachers the project lead belongs to or joins, such as the Computer Science Teachers Association's online community; the Hour of Code activity listings, for a game whose first lesson meets their requirements | The project lead, by hand | New teacher packs and lessons; the Hour of Code each December |
       | itch.io | Not yet set up: a free page for each game, pointing at its site | The project lead, by hand | Short devlogs for big changes |
@@ -15,9 +15,11 @@
       | Website | [darwinriver.github.io](https://darwinriver.github.io/), with a card linking each game | Merged changes | Where every post's link leads |
       | GitHub | [DarwinRiver](https://github.com/DarwinRiver) | Everyone | Code, issues and procedures, open to all |
 
-   2. <a id="1.2"></a>X is not used.
+   2. <a id="1.2"></a>When an account is set up, the project lead also sets the Action's variables and secrets, per [OR-01](../SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) §3.6, and asks for the account's host to be allowed in the network of Claude's cloud environment, so Claude can read it.
 
-   3. <a id="1.3"></a>Channels the project may add, each per [OR-01](../SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) §5.9: a short-video channel (robot runs and colony time-lapses are made for it), a Discord server for players and teachers, or a mailing list for teachers. Choose places where learners and teachers already are, and that the project lead can keep up with.
+   3. <a id="1.3"></a>X is not used.
+
+   4. <a id="1.4"></a>Channels the project may add, each per [OR-01](../SOPs/OR-01%20Reaching%20learners%20and%20teachers%20on%20social%20media.md) §5.10: a short-video channel (robot runs and colony time-lapses are made for it), a Discord server for players and teachers, or a mailing list for teachers. Choose places where learners and teachers already are, and that the project lead can keep up with.
 
 2. <a id="2"></a>Voice
 
